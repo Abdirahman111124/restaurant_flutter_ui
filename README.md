@@ -25,8 +25,7 @@ This is a modern Flutter UI application.
 
 ![Home](assets/screenshots/home.png)
 ![Details](assets/screenshots/details.png)
-![Splash](assets/screenshots/splash.png)
-
+![Slash](assets/screenshots/slash.png)
 ## 🚀 Features
 - Beautiful UI
 - Clean Design
